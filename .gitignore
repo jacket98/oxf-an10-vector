@@ -2,3 +2,14 @@ logs/
 run/
 *.out
 *.log
+
+# 本地联调用的外部依赖（不提交）
+/_ws42
+/bakasu_apk
+/deploy
+/loader_out
+/ota420
+/vector
+/perf_leak
+/oxf_repro/bin42
+/tools
