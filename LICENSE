@@ -1,0 +1,27 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+This project is licensed under the GNU General Public License v3.0.
+
+Copyright (C) 2026 oxf-an10-vector contributors
+
+The scripts in this repository are provided as-is, without warranty of any
+kind. Use at your own risk; running them will modify the state of your device
+(temporary root, SELinux policy, process cgroups, system services).
+
+The full text of the GNU General Public License v3.0 is available at:
+  https://www.gnu.org/licenses/gpl-3.0.txt
+
+----------------------------------------------------------------------
+SPDX-License-Identifier: GPL-3.0-only
+----------------------------------------------------------------------
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
